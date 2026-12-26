@@ -1,0 +1,2024 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>余辉 · Hui Yu | 湖北工业大学</title>
+    <meta
+      name="description"
+      content="湖北工业大学经济与管理学院副教授余辉，研究方向为科技情报与服务、技术需求感知和数据资产。Hui Yu, Hubei University of Technology."
+    />
+    <style>* {
+  box-sizing: border-box;
+}
+:root {
+  color-scheme: dark;
+  --bg: #060f1e;
+  --ink: #f1f7ff;
+  --sub: #a8bdd4;
+  --line: #20334c;
+  --mint: #64f5de;
+  --blue: #80bdff;
+  --mono: "Cascadia Code", Consolas, monospace;
+}
+body {
+  background: var(--bg);
+  color: var(--ink);
+  margin: 0;
+  font:
+    16px/1.8 Inter,
+    Arial,
+    "PingFang SC",
+    "Microsoft YaHei",
+    sans-serif;
+}
+.wrap {
+  width: min(1140px, 88%);
+  margin: auto;
+}
+button,
+a {
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+  background: none;
+  border: 0;
+  text-decoration: none;
+  padding: 0;
+}
+a:hover,
+button:hover,
+.active {
+  color: var(--mint);
+}
+header {
+  background: #060f1ef7;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  border-bottom: 1px solid var(--line);
+}
+.bar,
+nav,
+.heading,
+.links,
+.meta,
+.filters,
+.email,
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+.bar {
+  height: 72px;
+}
+.brand {
+  font: bold 24px Arial;
+  letter-spacing: -0.7px;
+  margin-right: auto;
+  gap: 14px;
+}
+.brand:before {
+  content: "";
+  width: 23px;
+  height: 25px;
+  background: linear-gradient(130deg, var(--mint), #5294ff);
+  clip-path: polygon(
+    0 0,
+    22% 0,
+    22% 39%,
+    48% 39%,
+    48% 0,
+    70% 0,
+    70% 61%,
+    22% 61%,
+    22% 100%,
+    0 100%,
+    0 0,
+    78% 0,
+    100% 0,
+    100% 100%,
+    39% 100%,
+    39% 78%,
+    78% 78%,
+    78% 0
+  );
+}
+nav {
+  font-size: 15px;
+  gap: 26px;
+  color: #cedaea;
+}
+nav a {
+  padding: 8px 0;
+  border-bottom: 2px solid transparent;
+}
+nav .active {
+  border-color: var(--mint);
+}
+#lang {
+  font: 600 14px var(--mono);
+  border: 1px solid #35536a;
+  padding: 6px 10px;
+  border-radius: 6px;
+  color: var(--mint);
+}
+#menu {
+  display: none;
+}
+main,
+section,
+footer {
+  scroll-margin-top: 72px;
+}
+.hero {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  background:
+    radial-gradient(ellipse 40% 100% at 74% 52%, #10335a, transparent),
+    linear-gradient(120deg, #08172c, #061121);
+  border-bottom: 1px solid var(--line);
+}
+.hero:before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -2;
+  background-image:
+    linear-gradient(#8cc7ff0a 1px, transparent 1px),
+    linear-gradient(90deg, #8cc7ff0a 1px, transparent 1px);
+  background-size: 44px 44px;
+  mask-image: linear-gradient(90deg, #0003, black);
+}
+.orbit {
+  position: absolute;
+  right: max(0px, calc(50% - 640px));
+  width: min(49%, 650px);
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: -1;
+}
+.intro {
+  padding: 58px 0 56px;
+}
+h1,
+h2,
+h3,
+p {
+  margin: 0;
+}
+.kicker {
+  color: var(--mint);
+  font-size: 15px;
+  letter-spacing: 0.06em;
+  max-width: 54%;
+}
+.kicker:before {
+  content: "";
+  display: inline-block;
+  width: 26px;
+  height: 2px;
+  background: var(--mint);
+  vertical-align: middle;
+  margin-right: 13px;
+}
+h1 {
+  font-size: clamp(48px, 5vw, 70px);
+  line-height: 1.24;
+  letter-spacing: 0.05em;
+  margin: 14px 0;
+}
+h1 small {
+  color: var(--blue);
+  font: 400 0.57em Arial;
+  margin-left: 20px;
+  letter-spacing: 0;
+}
+.role {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 16px;
+  max-width: 53%;
+}
+.bio {
+  max-width: 51%;
+  color: #bdcfe3;
+  line-height: 1.96;
+}
+.email {
+  width: fit-content;
+  gap: 11px;
+  color: var(--mint);
+  margin-top: 22px;
+  font: 15px var(--mono);
+  padding: 11px 15px;
+  border: 1px solid #296067;
+  border-radius: 7px;
+  background: #47e3d008;
+}
+.email:hover {
+  background: #47e3d01a;
+}
+.email svg {
+  width: 19px;
+}
+section {
+  padding: 44px 0;
+  border-bottom: 1px solid var(--line);
+}
+.heading {
+  justify-content: space-between;
+  margin-bottom: 24px;
+}
+h2 {
+  font-size: 27px;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  line-height: 1.45;
+}
+h2:before {
+  content: "";
+  width: 4px;
+  height: 23px;
+  background: var(--mint);
+  box-shadow: 0 0 12px #55f9de50;
+}
+h2 span {
+  font: 13px var(--mono);
+  color: #87a6c9;
+  letter-spacing: 0.055em;
+  text-transform: uppercase;
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+.grid > div {
+  background: linear-gradient(130deg, #10253d, #091729);
+  border: 1px solid #203d59;
+  border-radius: 12px;
+  padding: 22px 25px 26px;
+  position: relative;
+}
+.grid > div:nth-child(2) {
+  --mint: #85baff;
+}
+.grid > div:nth-child(3) {
+  --mint: #b9a4ff;
+}
+.num {
+  font: 15px var(--mono);
+  color: var(--mint);
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 14px;
+  align-items: center;
+}
+.num:before {
+  content: "";
+  height: 28px;
+  width: 34px;
+  background: var(--mint);
+  clip-path: polygon(
+    0 28%,
+    50% 0,
+    100% 28%,
+    50% 56%,
+    0 28%,
+    0 42%,
+    50% 70%,
+    100% 42%,
+    100% 55%,
+    50% 83%,
+    0 55%,
+    0 65%,
+    50% 93%,
+    100% 65%,
+    100% 77%,
+    50% 100%,
+    0 77%
+  );
+}
+.grid > div:nth-child(2) .num:before {
+  clip-path: polygon(
+    0 49%,
+    20% 49%,
+    32% 20%,
+    46% 76%,
+    61% 0,
+    78% 49%,
+    100% 49%,
+    100% 58%,
+    73% 58%,
+    63% 30%,
+    46% 100%,
+    31% 46%,
+    24% 58%,
+    0 58%
+  );
+}
+.grid > div:nth-child(3) .num:before {
+  clip-path: polygon(
+    0 100%,
+    0 63%,
+    17% 63%,
+    17% 100%,
+    27% 100%,
+    27% 30%,
+    44% 30%,
+    44% 100%,
+    55% 100%,
+    55% 47%,
+    72% 47%,
+    72% 100%,
+    83% 100%,
+    83% 0,
+    100% 0,
+    100% 100%
+  );
+}
+h3 {
+  font-size: 18px;
+  line-height: 1.6;
+}
+.grid h3 {
+  font-size: 20px;
+}
+.authors,
+.meta,
+.muted,
+.desc,
+.note {
+  font-size: 15px;
+  color: var(--sub);
+  margin-top: 6px;
+}
+.note {
+  font-size: 13px;
+  margin: -10px 0 18px;
+  color: #91a9c5;
+}
+.paper {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+  padding: 24px 0;
+  border-bottom: 1px solid var(--line);
+}
+.illustration {
+  width: 230px;
+  flex: none;
+  border: 1px solid #264769;
+  background: radial-gradient(ellipse at 40% 40%, #143855, #081629);
+  border-radius: 9px;
+}
+.paper h3 {
+  font-size: 19px;
+}
+.authors strong,
+.heading a,
+.links,
+summary,
+.more,
+dialog button,
+.filters button {
+  color: var(--mint);
+}
+.meta {
+  gap: 9px;
+  flex-wrap: wrap;
+}
+.meta b {
+  color: var(--blue);
+}
+.links {
+  gap: 20px;
+  font-size: 14px;
+  margin-top: 7px;
+}
+.links a:hover,
+.links button:hover,
+.more:hover,
+.heading a:hover {
+  text-decoration: underline;
+}
+.more {
+  display: block;
+  margin: 26px auto 0;
+}
+.filters {
+  gap: 14px;
+  flex-wrap: wrap;
+}
+input,
+select,
+textarea {
+  border: 1px solid #36526e;
+  background: #0c1b30;
+  padding: 10px 14px;
+  color: var(--ink);
+  border-radius: 6px;
+  font: 15px Arial;
+  max-width: 100%;
+}
+input {
+  flex: 1;
+  min-width: 0;
+}
+input::placeholder {
+  color: #93aeca;
+}
+.row {
+  display: grid;
+  grid-template-columns: 185px auto;
+  gap: 12px;
+  padding: 19px 0;
+}
+.row + .row {
+  border-top: 1px solid #182b42;
+}
+.year {
+  font: 15px/1.85 var(--mono);
+  color: var(--blue);
+}
+details {
+  margin-top: 15px;
+  background: #0b192b;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 13px 20px;
+}
+summary {
+  cursor: pointer;
+}
+footer {
+  background: #0b1c32;
+  padding: 46px 0;
+}
+footer p {
+  margin-top: 12px;
+  color: var(--sub);
+}
+footer a:last-child {
+  display: block;
+  text-align: right;
+  color: var(--blue);
+}
+dialog {
+  width: min(600px, 93%);
+  background: var(--bg);
+  border: 1px solid #35536a;
+  border-radius: 12px;
+  color: var(--ink);
+  padding: 25px;
+}
+dialog::backdrop {
+  background: #030815ca;
+}
+textarea {
+  margin: 12px 0;
+  width: 100%;
+  height: 240px;
+  font: 15px/1.65 var(--mono);
+}
+dialog button {
+  margin-right: 20px;
+}
+@media (max-width: 1050px) {
+  nav {
+    gap: 15px;
+  }
+  .bar {
+    gap: 14px;
+  }
+  .grid {
+    gap: 12px;
+  }
+  .grid > div {
+    padding: 18px;
+  }
+  .intro {
+    padding: 38px 0;
+  }
+}
+@media (max-width: 900px) {
+  .bar {
+    height: 62px;
+  }
+  #menu {
+    display: block;
+    font-size: 22px;
+  }
+  nav {
+    display: none;
+    position: absolute;
+    top: 62px;
+    left: 0;
+    right: 0;
+    padding: 20px;
+    background: #0a192e;
+    box-shadow: 0 10px 20px #0005;
+  }
+  nav.open {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  .grid {
+    grid-template-columns: 1fr;
+  }
+  .grid > div {
+    padding: 20px 22px;
+  }
+  .num {
+    float: right;
+    margin: 0;
+  }
+  .num:before {
+    display: none;
+  }
+  .row {
+    grid-template-columns: 155px auto;
+  }
+  .illustration {
+    width: 175px;
+  }
+  .paper {
+    gap: 18px;
+  }
+  .orbit {
+    right: -4%;
+  }
+  .intro .bio,
+  .kicker,
+  .role {
+    max-width: 58%;
+  }
+  .role {
+    font-size: 16px;
+  }
+  h2 span {
+    display: none;
+  }
+}
+@media (max-width: 650px) {
+  .intro {
+    padding: 36px 0;
+  }
+  .orbit {
+    width: 59%;
+    top: 108px;
+    right: -15%;
+    opacity: 0.66;
+    mask-image: linear-gradient(to right, transparent 5%, black 56%);
+  }
+  h1 {
+    font-size: 42px;
+    line-height: 1.3;
+    margin: 13px 0;
+  }
+  h1 small {
+    display: block;
+    margin: 0;
+    font-size: 23px;
+  }
+  .kicker {
+    font-size: 13px;
+    max-width: 75%;
+  }
+  .intro .bio,
+  .role {
+    max-width: 100%;
+  }
+  .role {
+    font-size: 15px;
+    margin-top: 20px;
+  }
+  .bio {
+    font-size: 15px;
+  }
+  .email {
+    font-size: 14px;
+  }
+  .heading {
+    gap: 10px;
+    margin-bottom: 18px;
+  }
+  .heading a {
+    font-size: 14px;
+  }
+  h2 {
+    font-size: 22px;
+    gap: 10px;
+  }
+  .grid h3 {
+    font-size: 18px;
+  }
+  section {
+    padding: 31px 0;
+  }
+  .paper {
+    display: block;
+    padding: 20px 0;
+  }
+  .illustration {
+    width: 100%;
+    height: 149px;
+    margin-bottom: 10px;
+  }
+  .paper h3,
+  h3 {
+    font-size: 17px;
+  }
+  .row {
+    display: block;
+  }
+  .year {
+    margin-bottom: 5px;
+  }
+  .filters {
+    gap: 9px;
+  }
+  .filters input {
+    flex-basis: 100%;
+  }
+  select {
+    padding: 9px 5px;
+    font-size: 14px;
+  }
+  details {
+    padding: 12px;
+  }
+}
+</style>
+  </head>
+  <body>
+    <header>
+      <div class="wrap bar">
+        <a class="brand" href="#home">Hui Yu</a>
+        <nav></nav>
+        <button id="lang">EN</button
+        ><button id="menu" aria-label="Menu" aria-expanded="false">☰</button>
+      </div>
+    </header>
+    <main id="home"></main>
+    <footer id="contact"></footer>
+    <script>const papers = [
+  [
+    53,
+    2027,
+    "“顺其自然”还是“防患未然”：绿色技术发展趋势感知、研判与预测研究",
+    "",
+    "现代情报",
+    "录用",
+    "",
+  ],
+  [
+    54,
+    2026,
+    "基于融合网络的“技术-需求”双向预测方法研究——以新能源汽车行业为例",
+    "余辉，魏梓萌，周晶",
+    "情报杂志",
+    "录用",
+    "",
+  ],
+  [
+    55,
+    2026,
+    "基于技术—功效关联分析的技术替代多维路径与模式研究",
+    "余辉，周晶，谢厚艳，等",
+    "情报理论与实践",
+    "网络首发 · 1-15",
+    "https://link.cnki.net/urlid/11.1762.G3.20260916.1134.002",
+  ],
+  [
+    56,
+    2026,
+    "Digital transformation and new quality productive forces: evidence from Chinese listed firms",
+    "Wu Q, Xia W, Xin X, Yu H",
+    "China Accounting and Finance Review",
+    "Ahead of print",
+    "https://doi.org/10.1108/CAFR-03-2026-0042",
+  ],
+  [
+    58,
+    2026,
+    "技术需求弱信号感知模型研究——来自最速曲线思想的跨学科启示",
+    "余辉，吴昀璟，夏文蕾",
+    "情报学报",
+    "45(4):520-533",
+    "",
+  ],
+  [
+    59,
+    2026,
+    "基于场景化动态评估的数据资产价值研究",
+    "夏文蕾，魏梓萌，余辉，等",
+    "信息资源管理学报",
+    "16(2):25-39",
+    "",
+  ],
+  [
+    60,
+    2026,
+    "数据要素共享对企业绿色技术创新的影响研究",
+    "夏文蕾，周若颖，魏梓萌，等",
+    "管理学报",
+    "23(3):484-493",
+    "",
+  ],
+  [
+    61,
+    2026,
+    "基于文本图表征的GAI生成内容与原始语料的对比研究",
+    "黄炜，吴昀璟，余辉，等",
+    "情报杂志",
+    "45(2):124-130+175",
+    "",
+  ],
+  [
+    183,
+    2026,
+    '视听场景下"主体-文本-音频"多模态数据',
+    "周晶，余辉",
+    "中国传媒科技",
+    "录用",
+    "",
+  ],
+  [
+    184,
+    2026,
+    "科技竞争态势下数智赋能技术供需匹配体系框架研究",
+    "程钰，谢厚艳，王骏阳，等",
+    "市场瞭望",
+    "(02):7-9",
+    "",
+  ],
+  [
+    62,
+    2025,
+    "基于生成式人工智能的技术需求预见方法研究——以新能源汽车技术为例",
+    "余辉，吴昀璟，夏文蕾，等",
+    "情报工程",
+    "11(05):96-105",
+    "",
+  ],
+  [
+    63,
+    2025,
+    "基于生成式人工智能的课堂教学实验设计与实践",
+    "余辉，夏文蕾，程钰，等",
+    "实验室研究与探索",
+    "44(11):121-125+221",
+    "",
+  ],
+  [
+    64,
+    2025,
+    "多学科视角下数据资产内涵、特征及价值化实施路径",
+    "夏文蕾，程佳银，余辉，等",
+    "财会通讯",
+    "(12):3-12+54",
+    "",
+  ],
+  [
+    65,
+    2025,
+    "“知识—合作”网络视角下产业链技术发展态势分析——以新能源汽车产业为例",
+    "余辉，周晶，吴昀璟，等",
+    "情报理论与实践",
+    "48(06):113-122",
+    "",
+  ],
+  [
+    66,
+    2025,
+    "数据资产化对企业新质生产力的影响研究——来自A股上市企业的经验数据",
+    "夏文蕾，吴昀璟，余辉*，等",
+    "图书情报工作",
+    "69(07):28-41",
+    "",
+  ],
+  [
+    67,
+    2025,
+    "基于可解释机器学习的直播带货中用户购买行为预测研究",
+    "黄炜，白珊珊，余辉*，等",
+    "海南大学学报(人文社会科学版)",
+    "网络首发 · 1-10",
+    "",
+  ],
+  [
+    68,
+    2025,
+    "“政府—市场—企业”三维视角下技术需求弱信号感知研究——以新能源汽车领域为例",
+    "余辉，吴昀璟，夏文蕾，等",
+    "情报理论与实践",
+    "48(03):106-116",
+    "",
+  ],
+  [
+    72,
+    2025,
+    "生成式人工智能引发的网络舆情风险预警研究——基于引爆点理论分析",
+    "黄炜，吴昀璟，余辉*，等",
+    "情报杂志",
+    "44(03):98-106",
+    "",
+  ],
+  [
+    189,
+    2025,
+    "面向技术转移的供需匹配关键环节的分析与建议",
+    "周晶，魏梓萌，廖盼，余辉，夏文蕾",
+    "市场瞭望",
+    "(10):19-21",
+    "",
+  ],
+  [
+    69,
+    2024,
+    "科技竞争态势下的技术需求弱信号感知研究",
+    "余辉，吕星仪，夏文蕾，等",
+    "情报杂志",
+    "43(12):106-116",
+    "",
+  ],
+  [
+    70,
+    2024,
+    "数据资产评估与定价：基于“开发—应用—风险”三维模型",
+    "夏文蕾，吴昀璟，余辉，等",
+    "财会月刊",
+    "45(21):89-95",
+    "",
+  ],
+  [
+    71,
+    2024,
+    "生成式人工智能技术在实验教学中的应用——以数据科学实验为例",
+    "黄炜，吴昀璟，余辉*，等",
+    "实验室研究与探索",
+    "43(09):122-128+154",
+    "",
+  ],
+  [
+    73,
+    2024,
+    "数字化背景下企业环境绩效影响因素组态与路径——以新能源汽车制造业为例",
+    "夏文蕾，余辉，程佳银，周晶，陈晓芳*",
+    "财会通讯",
+    "(16):89-95",
+    "",
+  ],
+  [
+    74,
+    2024,
+    "基于“标杆—个性”的企业技术专利研发方向识别——以新能源汽车企业为例",
+    "余辉，周晶，夏文蕾，等",
+    "情报理论与实践",
+    "47(11):130-138",
+    "",
+  ],
+  [
+    75,
+    2024,
+    "技术供需视角下技术专利发展需求识别——以新能源汽车领域为例",
+    "余辉，魏梓萌，周晶，等",
+    "情报理论与实践",
+    "47(06):125-134",
+    "",
+  ],
+  [
+    76,
+    2024,
+    "跨领域跨时间的技术需求热点分布及其趋势预测",
+    "余辉，魏梓萌，夏文蕾，等",
+    "情报理论与实践",
+    "47(05):139-147",
+    "",
+  ],
+  [
+    77,
+    2024,
+    "生成式AI在情报研究中的应用——以ChatGPT为例",
+    "黄炜，白珊珊，余辉，等",
+    "情报探索",
+    "(08):65-72",
+    "",
+  ],
+  [
+    78,
+    2024,
+    "基于文本匹配-组态优化的两阶段技术供需匹配方法研究",
+    "余辉，夏文蕾*，黄炜",
+    "情报学报",
+    "43(3):261-273",
+    "",
+  ],
+  [
+    181,
+    2024,
+    "全生命周期视角下的生成式人工智能治理框架研究",
+    "黄炜，张玉滢，刘勇，等",
+    "图书与情报",
+    "(06):73-85",
+    "",
+  ],
+  [
+    83,
+    2022,
+    "技术转移相关概念辨析与研究现状",
+    "余辉，马超，张羽帆*",
+    "中国高校科技",
+    "(10):84-91",
+    "",
+  ],
+  [
+    84,
+    2022,
+    "机构投资者网络研究综述与展望",
+    "李琴，陈晓芳，余辉*",
+    "财会月刊",
+    "(23):143-153",
+    "",
+  ],
+  [
+    79,
+    2021,
+    "国家安全战略信息需求建模与智能匹配",
+    "李纲，余辉，夏义堃*",
+    "情报学报",
+    "40(11): 1129-1138",
+    "",
+  ],
+  [
+    80,
+    2021,
+    "基于多层语义相似的技术供需文本匹配模型研究",
+    "李纲，余辉，毛进*",
+    "数据分析与知识发现",
+    "5(12): 25-36",
+    "",
+  ],
+  [
+    81,
+    2021,
+    "技术交易中供需匹配影响因素研究——基于TOE框架的组态分析",
+    "李纲，余辉*，梁镇涛等",
+    "情报理论与实践",
+    "45(2):85-93+120",
+    "",
+  ],
+  [
+    82,
+    2021,
+    "在线技术供需文本匹配方法研究综述",
+    "余辉*，梁镇涛，谢豪",
+    "情报科学",
+    "39(07):177-185",
+    "",
+  ],
+  [
+    85,
+    2021,
+    "中国管理科学领域热点主题识别与趋势预测",
+    "余辉*，梁镇涛，张羽帆",
+    "中国科技论坛",
+    "(8):145-156",
+    "",
+  ],
+  [
+    86,
+    2020,
+    "多来源多模态数据融合与集成研究进展",
+    "余辉*，梁镇涛，鄢宇晨",
+    "情报理论与实践",
+    "43(11):169-178",
+    "",
+  ],
+  [
+    87,
+    2020,
+    "政务微博评论中情感极性分析方法研究——以上海公安机构微博为例",
+    "马超，余辉*，夏文蕾，管为栋",
+    "现代情报",
+    "40(03):157-168",
+    "",
+  ],
+  [
+    88,
+    2019,
+    "国外政务社交媒体研究回顾及对我国的启示",
+    "余辉*，程钰，李鹏程",
+    "情报科学",
+    "37(11):64-72",
+    "",
+  ],
+  [
+    89,
+    2019,
+    "基于网民行为的网络恐怖事件评测与应急模型研究",
+    "余辉*，程钰",
+    "情报科学",
+    "37(10):133-139",
+    "",
+  ],
+  [
+    90,
+    2017,
+    "基于被引片段识别的科技文摘综述",
+    "李纲，徐健，余辉等",
+    "现代情报",
+    "37(09):171-176",
+    "",
+  ],
+  [
+    91,
+    2017,
+    "网络反恐知识库构建研究",
+    "黄炜*，余辉，李岳峰",
+    "情报杂志",
+    "36(05):168-174",
+    "",
+  ],
+  [
+    92,
+    2017,
+    "基于网民行为的网络恐怖事件影响因子研究",
+    "黄炜*，余辉，李岳峰",
+    "情报杂志",
+    "36(03):24-30",
+    "",
+  ],
+  [
+    93,
+    2017,
+    "网络舆情事件演化的仿真实践研究",
+    "黄炜*，余辉，李岳峰，等",
+    "现代情报",
+    "37(8): 65-73",
+    "",
+  ],
+  [
+    94,
+    2016,
+    "国内网络反恐研究的现状、问题和展望",
+    "黄炜*，余辉，李岳峰",
+    "现代图书情报技术",
+    "(11):1-10",
+    "",
+  ],
+  [
+    95,
+    2016,
+    "基于微信用户行为的分享预测模型研究",
+    "黄炜*，余辉，李岳峰",
+    "情报理论与实践",
+    "39(11):89-94",
+    "",
+  ],
+  [
+    96,
+    2016,
+    "微信研究回顾与展望",
+    "黄炜*，余辉，李岳峰",
+    "现代情报",
+    "36(06):171-177",
+    "",
+  ],
+];
+const projects = [
+  [
+    "72404081",
+    "科技竞争态势下技术需求弱信号感知研究",
+    "国家自然科学基金青年项目",
+    "2025.1 – 2027.12",
+    0,
+  ],
+  [
+    "22Q046",
+    "多维数据融合下面向技术需求的技术成果智能匹配机制",
+    "湖北省教育厅哲学社会科学青年项目",
+    "2023.1 – 2025.12",
+    0,
+  ],
+  [
+    "XJ2022004501",
+    "复杂环境下技术需求分析方法与供需匹配模式研究",
+    "湖北工业大学高层次人才科研启动基金",
+    "2023.1 – 2025.12",
+    0,
+  ],
+  [
+    "HNCGLY2605",
+    "AIGC驱动农业数据资产场景增值机制研究",
+    "湖北农村社会管理创新研究中心2026年度开放基金",
+    "2027.1 – 2028.12",
+    0,
+  ],
+  [
+    "HNCGLY2503",
+    "AIGC赋能农业全产业链技术需求识别研究",
+    "湖北农村社会管理创新研究中心2025年度开放基金",
+    "2026.1 – 2026.12",
+    0,
+  ],
+  [
+    "241100643014002",
+    "AIGC设计新范式与实践",
+    "教育部产学合作协同育人项目",
+    "2025.4 – 2026.4",
+    1,
+  ],
+  [
+    "2025XZ16",
+    "AIGC 多模态学习范式创新研究 ——基于大数据专业实验教学的创新能力培养实践",
+    "湖北工业大学校重点教学改革项目",
+    "2026.1 – 2028.12",
+    1,
+  ],
+  [
+    "24YJC630239",
+    "数据要素驱动视角下数据资产的确认计量、信息披露及经济后果研究",
+    "教育部人文社会科学青年项目",
+    "",
+    2,
+  ],
+  [
+    "23YJC630160",
+    "高技术企业关键核心技术突破中创新组织模式的动态演进：机制、路径和对策研究",
+    "教育部人文社会科学青年项目",
+    "",
+    2,
+  ],
+  ["71921002", "信息资源管理", "国家自然科学基金创新研究群体项目", "", 2],
+  [
+    "2018YFB1404300",
+    "长江中游城市群综合科技服务平台研发与应用示范",
+    "国家重点研发计划项目",
+    "",
+    2,
+  ],
+  [
+    "71790612",
+    "国家安全大数据综合信息集成与分析方法",
+    "国家自然科学基金重大课题",
+    "",
+    2,
+  ],
+  [
+    "71603075",
+    "面向个人用户的云存储服务使用行为机理及安全风险控制研究",
+    "国家自然科学基金青年项目",
+    "",
+    2,
+  ],
+  [
+    "71571064",
+    "大数据环境下基于特征本体学习的无监督文本分类方法研究",
+    "国家自然科学基金项目",
+    "",
+    2,
+  ],
+  [
+    "71303075",
+    "微博环境下实时主动感知网络舆情事件的多核方法研究",
+    "国家自然科学基金项目",
+    "",
+    2,
+  ],
+  [
+    "2016ADC026",
+    "基于能力与效率评价的我国区域创新路径选择研究",
+    "湖北省技术创新专项软科学项目",
+    "",
+    2,
+  ],
+];
+const email = "yuhui@hbut.edu.cn";
+const selected = [58, 78, 68, 65, 69, 74, 75, 76];
+const topics = [
+  [
+    "科技情报与服务",
+    "Science and technology intelligence",
+    "结合专利、知识网络与合作关系，分析产业链技术发展态势，研究技术发展预测、技术替代路径及供需匹配。",
+    "I study technological change, substitution pathways and supply–demand matching using patents, knowledge networks and collaboration data.",
+  ],
+  [
+    "技术需求感知",
+    "Technology demand sensing",
+    "从政府、市场和企业三个视角识别技术需求的早期信号，追踪需求热点在不同领域和时间段的变化。",
+    "I identify early signals of technology demand in government, market and firm data and track how demand shifts across fields and over time.",
+  ],
+  [
+    "数据资产",
+    "Data assets",
+    "研究不同应用场景下数据资产的价值评估与定价，考察数据要素共享对企业绿色技术创新的影响。",
+    "I study how to value and price data assets across use cases and how data sharing affects green innovation in firms.",
+  ],
+];
+const experience = [
+  [
+    "2022 — 至今",
+    "湖北工业大学 · 经济与管理学院",
+    "School of Economics and Management, Hubei University of Technology",
+    "大数据管理与应用专业",
+    "Big Data Management and Application",
+  ],
+  [
+    "2018 — 2022",
+    "武汉大学 · 管理学博士",
+    "Doctor of Management, Wuhan University",
+    "管理科学与工程　导师：李纲",
+    "Management Science and Engineering · Advisor: Gang Li",
+  ],
+  [
+    "2015 — 2018",
+    "湖北工业大学 · 管理学硕士",
+    "Master of Management, Hubei University of Technology",
+    "管理科学与工程　导师：黄炜",
+    "Management Science and Engineering · Advisor: Wei Huang",
+  ],
+  [
+    "2011 — 2015",
+    "湖北工业大学 · 管理学学士",
+    "Bachelor of Management, Hubei University of Technology",
+    "信息管理与信息系统",
+    "Information Management and Information Systems",
+  ],
+];
+const teaching = [
+  [
+    "主讲课程",
+    "操作系统原理、数据科学基础、算法与数据结构、非结构化数据分析与管理应用",
+    "Operating Systems, Fundamentals of Data Science, Algorithms and Data Structures, Unstructured Data Analysis and Management",
+  ],
+  [
+    "实践教学",
+    "认知实习、创新创业实践、大数据技术综合课程实习、毕业论文与毕业实践",
+    "Fieldwork, innovation and entrepreneurship, integrated big data projects, undergraduate theses and internships",
+  ],
+  [
+    "2026",
+    "指导学生获湖北省第十四届“挑战杯”大学生创业计划竞赛二等奖",
+    "Student team won second prize in the 14th Hubei Challenge Cup entrepreneurship competition",
+  ],
+  [
+    "2025",
+    "指导大创项目“绘声绘色，智绘未来——AIGC设计新范式”获省级立项",
+    "Provincial undergraduate innovation project on generative AI in design",
+  ],
+  [
+    "2024 — 2025",
+    "指导学生连续两届获能源经济学术创意大赛省二等奖",
+    "Student teams won provincial second prizes in two consecutive Energy Economics competitions",
+  ],
+  [
+    "2024",
+    "指导“感‘情’用‘势’，见‘微’知著——科技竞争态势下技术需求弱信号感知研究”获省级大创项目立项",
+    "Provincial undergraduate innovation project on weak signals of technology demand",
+  ],
+  [
+    "2024",
+    "第十四届“创新、创意及创业”挑战赛优秀指导老师",
+    "Outstanding Advisor, 14th Innovation, Creativity and Entrepreneurship Challenge",
+  ],
+];
+const honors = [
+  [
+    "2024 — 2026",
+    "连续三年入选中国知网高被引学者 TOP 5%",
+    "CNKI Highly Cited Scholar, Top 5% for three consecutive years",
+  ],
+  [
+    "2026",
+    "湖北工业大学“百优讲师”",
+    "Top 100 Lecturers, Hubei University of Technology",
+  ],
+  [
+    "2026",
+    "知识管理与知识创新学术研讨会一等论文、三等论文",
+    "First and third prizes, Symposium on Knowledge Management and Knowledge Innovation",
+    "《技术替代前后特征对比与发展策略研究——基于专利技术功效与替代约束的分析》《数字并购对企业绿色技术创新影响的实证检验》",
+    "Papers on technology substitution and the relationship between digital acquisitions and green innovation",
+  ],
+  [
+    "2026",
+    "第四届全国图书馆学博士生学术论坛交叉创新奖",
+    "Interdisciplinary Innovation Award, 4th National Doctoral Forum on Library Science",
+    "《“技术-科学-企业”关联视角下的技术发展信号识别研究》",
+    "Research on technological signals linking science, technology and firms",
+  ],
+  [
+    "2025",
+    "《图书情报工作》2023—2025 年度优秀论文",
+    "Outstanding Paper, Library and Information Service, 2023–2025",
+    "《数据资产化对企业新质生产力的影响研究——来自A股上市企业的经验数据》",
+    "Study of data assets and productivity in Chinese A-share companies",
+  ],
+  [
+    "2025",
+    "湖北工业大学校级优秀班导师",
+    "Outstanding Class Advisor, Hubei University of Technology",
+  ],
+  [
+    "2025",
+    "图书馆学博士论坛论文一等奖，信息资源管理年会三篇论文获三等奖",
+    "First prize at the Library Science Doctoral Forum and three third prizes at the Information Resources Management Annual Conference",
+  ],
+  [
+    "2024",
+    "湖北工业大学“科研之星”",
+    "Research Star, Hubei University of Technology",
+  ],
+  [
+    "2023",
+    "第四届“数据分析与知识发现”学术研讨会优秀论文奖",
+    "Outstanding Paper, 4th Symposium on Data Analysis and Knowledge Discovery",
+  ],
+  [
+    "2021 — 2022",
+    "第十一届、第十二届全国情报学博士生学术论坛论文一等奖",
+    "First prize at the 11th and 12th National Doctoral Forums on Information Science",
+  ],
+  [
+    "2020",
+    "武汉大学优秀助教",
+    "Outstanding Teaching Assistant, Wuhan University",
+  ],
+  [
+    "2017",
+    "硕士研究生国家奖学金",
+    "National Scholarship for Master’s Students",
+  ],
+];
+</script>
+    <script>const note = () =>
+  '<p class="note">' +
+  t(
+    "配图为研究主题示意，不代表论文实测数据。",
+    "Illustrations are conceptual and do not show study results.",
+  ) +
+  "</p>";
+const $ = (s) => document.querySelector(s);
+let en = false,
+  query = "",
+  year = "",
+  statusFilter = "";
+const t = (a, b) => (en ? b : a);
+const mail =
+  '<a class="email" href="mailto:' +
+  email +
+  '"><svg viewBox="0 0 24 18" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="1" y="1" width="22" height="16" rx="2"/><path d="M2 3l10 7 10-7"/></svg>' +
+  email +
+  "</a>";
+const nav = [
+  ["home", "首页", "Home"],
+  ["research", "研究", "Research"],
+  ["papers", "论文", "Papers"],
+  ["projects", "项目", "Projects"],
+  ["teaching", "教学", "Teaching"],
+  ["education", "经历", "Career"],
+  ["awards", "荣誉", "Honors"],
+  ["contact", "联系", "Contact"],
+];
+function landscape() {
+  return '<canvas width="1360" height="900" class="orbit" aria-hidden="true"></canvas>';
+}
+function globe() {
+  const el = $(".orbit");
+  if (!el) return;
+  const ctx = el.getContext("2d");
+  ctx.scale(2, 2);
+  ctx.translate(340, 225);
+  let seed = 31;
+  const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
+  const tau = Math.PI * 2,
+    cyan = "#69fff1",
+    blue = "#569eff";
+  function dot(x, y, r, c, a = 1) {
+    ctx.globalAlpha = a;
+    ctx.fillStyle = c;
+    ctx.beginPath();
+    ctx.arc(x, y, r, 0, tau);
+    ctx.fill();
+  }
+  function glow(x, y, r, c) {
+    for (let k = 5; k >= 1; k--) dot(x, y, k * r, c, k === 1 ? 1 : 0.18 / k);
+    dot(x, y, r * 0.6, "white");
+  }
+  for (let i = 0; i < 310; i++)
+    dot(rnd() * 650 - 325, rnd() * 430 - 215, rnd() * 1.25, cyan, rnd() * 0.52);
+  ctx.rotate(-0.29);
+  for (let i = 0; i < 4; i++) {
+    ctx.strokeStyle = i % 2 ? blue : cyan;
+    ctx.globalAlpha = 0.3;
+    ctx.lineWidth = 0.8;
+    ctx.beginPath();
+    ctx.ellipse(0, 0, 199 + i * 31, 65 + i * 8, i * 0.09 - 0.14, 0, tau);
+    ctx.stroke();
+  }
+  const g = ctx.createRadialGradient(-35, -30, 0, 0, 0, 165);
+  g.addColorStop(0, "#071733");
+  g.addColorStop(0.87, "#0b3257");
+  g.addColorStop(1, "#106782");
+  dot(0, 0, 165, g);
+  for (let k = 0; k < 78; k++) {
+    let v = (k * Math.PI) / 78 - Math.PI / 2;
+    for (let j = 0; j < 175; j++) {
+      let u = (j * tau) / 175,
+        x = Math.cos(u) * Math.cos(v),
+        z = Math.sin(u) * Math.cos(v),
+        y = Math.sin(v);
+      let h = y * 0.96 - z * 0.28,
+        d = y * 0.28 + z * 0.96;
+      if (d < 0) continue;
+      let f =
+        Math.sin(x * 12 + h * 4) +
+        Math.cos(h * 13 + d * 4) +
+        0.6 * Math.sin(x * 26 - h * 20);
+      dot(
+        x * 165,
+        h * 165,
+        (f > 0 ? 1.35 : 0.76) * (0.7 + 0.4 * rnd()),
+        f > 0 ? cyan : blue,
+        (0.45 + rnd() * 0.5) * (1 - d * 0.35),
+      );
+    }
+  }
+  let pts = Array.from({ length: 61 }, () => {
+    let a = rnd() * tau,
+      r = Math.sqrt(rnd()) * 162;
+    return [r * Math.cos(a), r * Math.sin(a)];
+  });
+  pts.forEach(([x, y], i) => {
+    pts.slice(i + 1).forEach(([a, b]) => {
+      let dist = Math.hypot(a - x, b - y);
+      if (dist > 92) return;
+      ctx.globalAlpha = 0.66 - dist / 160;
+      ctx.strokeStyle = cyan;
+      ctx.lineWidth = 0.9;
+      ctx.beginPath();
+      ctx.moveTo(x, y);
+      ctx.lineTo(a, b);
+      ctx.stroke();
+    });
+    glow(x, y, i % 5 ? 1.5 : 3.2, cyan);
+  });
+  for (let i = 0; i < 4; i++) {
+    ctx.save();
+    ctx.rotate(i * 0.09 - 0.14);
+    ctx.strokeStyle = i % 2 ? blue : cyan;
+    ctx.globalAlpha = 0.84;
+    ctx.lineWidth = i === 0 ? 1.7 : 0.7;
+    let a = 199 + i * 31,
+      b = 65 + i * 8;
+    ctx.beginPath();
+    ctx.ellipse(0, 0, a, b, 0, 0, Math.PI);
+    ctx.stroke();
+    let u = [2.8, 1, 0.5, 3.35][i];
+    glow(a * Math.cos(u), b * Math.sin(u), 3.8, cyan);
+    ctx.restore();
+  }
+}
+const repeat = (n, f) => Array.from({ length: n }, (_, i) => f(i)).join("");
+function figure(id, title) {
+  let seed = id * 531,
+    rand = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
+  let [c, d] = [
+    ["#5cffda", "#41a8ff"],
+    ["#a391ff", "#4edfff"],
+    ["#38d3ff", "#ffbe66"],
+    ["#52ffbc", "#ac92ff"],
+  ][id % 4];
+  const path = (p, color = c, w = 1, o = 0.8) =>
+    '<path d="' +
+    p +
+    '" fill="none" stroke="' +
+    color +
+    '" stroke-width="' +
+    w +
+    '" opacity="' +
+    o +
+    '"/>';
+  const dot = (x, y, r, color = c, o = 1) =>
+    '<circle cx="' +
+    x +
+    '" cy="' +
+    y +
+    '" r="' +
+    r +
+    '" fill="' +
+    color +
+    '" opacity="' +
+    o +
+    '"/>';
+  const node = (x, y, r, color) =>
+    dot(x, y, r * 2.3, color, 0.12) +
+    dot(x, y, r, color) +
+    dot(x, y, r * 0.42, "white");
+  const line = (x, y, a, b, color, w, o) =>
+    path("M" + x + " " + y + "L" + a + " " + b, color, w, o);
+  let s =
+    repeat(14, (i) => line(i * 20, 0, i * 20, 156, c, 0.45, 0.13)) +
+    repeat(8, (i) => line(0, i * 20, 280, i * 20, c, 0.45, 0.13));
+  let label = "";
+  if (id === 58) {
+    label = "最速曲线与直线路径示意";
+    let arc = (i) => [28 + 70 * (i - Math.sin(i)), 24 + 56 * (1 - Math.cos(i))];
+    s +=
+      line(28, 24, 28 + 70 * Math.PI, 136, d, 1.5) +
+      repeat(20, (k) =>
+        path(
+          "M28 24 Q" + (28 + k * 5) + " " + (151 - k * 3) + " 248 136",
+          d,
+          0.8,
+          0.3,
+        ),
+      ) +
+      path(
+        "M" +
+          Array.from({ length: 91 }, (_, i) => arc((i * Math.PI) / 90)).join(
+            " L",
+          ),
+        c,
+        2.7,
+        1,
+      ) +
+      [0, 1.6, Math.PI].map((a) => node(...arc(a), 4, c)).join("");
+  } else if (/匹配|供需|双向/.test(title)) {
+    label = "供需匹配关系示意";
+    s +=
+      repeat(7, (i) => {
+        let y = 20 + i * 19,
+          b = 20 + ((i * 3 + id) % 7) * 19;
+        return (
+          repeat(3, (k) =>
+            path(
+              "M36 " + y + " C130 " + y + " 150 " + (b + k * 5) + " 244 " + b,
+              i % 2 ? c : d,
+              k ? 0.6 : 1.8,
+              k ? 0.4 : 1,
+            ),
+          ) +
+          node(36, y, 4, c) +
+          node(244, b, 4, d)
+        );
+      }) + path("M140 8V148", c, 0.5, 0.4);
+  } else if (/政府—市场|弱信号|预警|感知/.test(title)) {
+    label = "多源信号检测示意";
+    s += repeat(3, (k) => {
+      let y = 34 + 44 * k,
+        x = 72 + ((k * 61 + id) % 140);
+      return (
+        path(
+          "M" +
+            Array.from({ length: 251 }, (_, i) => [
+              15 + i,
+              y +
+                Math.sin(i * 0.53) * Math.exp(-Math.pow((i - x) / 17, 2)) * 18 +
+                rand() * 4,
+            ]).join(" L"),
+          k === 1 ? d : c,
+          1.4,
+        ) + node(x + 15, y, 3.4, d)
+      );
+    });
+  } else if (/网络|合作|关联|传播|转移|共享|舆情|微博|微信/.test(title)) {
+    label = "关联网络示意";
+    let points = Array.from({ length: 42 }, (_, i) => [
+      54 + (i % 3) * 85 + rand() * 60 - 30,
+      45 + (((i % 3) + id) % 2) * 57 + rand() * 60 - 30,
+    ]);
+    points.forEach(([x, y], i) =>
+      points.slice(i + 1).forEach(([u, v]) => {
+        if (Math.hypot(x - u, y - v) < 72)
+          s += line(x, y, u, v, i % 2 ? c : d, 0.65, 0.4);
+      }),
+    );
+    points.forEach(
+      ([x, y], i) => (s += node(x, y, 1.5 + rand() * 2.6, i % 3 ? c : d)),
+    );
+  } else if (/数据资产|企业|绩效|财|价值|Digital/.test(title)) {
+    label = "多维数据示意";
+    s +=
+      repeat(11, (i) => {
+        let x = 23 + 22 * i,
+          y = 111 - rand() * 37 - i * 4;
+        return (
+          path("M" + x + " 129V" + y, i % 2 ? d : c, 12, 0.58) +
+          line(x - 6, y, x + 6, y, c, 2)
+        );
+      }) +
+      path("M12 106C98 48 120 128 264 21", c, 2) +
+      node(264, 21, 4, c);
+  } else if (/生成|人工智能|文本|语义|多模态|知识库/.test(title)) {
+    label = "多层信息处理示意";
+    let layers = [4, 6, 5 + (id % 3), 3];
+    layers.forEach((n, k) => {
+      for (let j = 0; j < n; j++) {
+        let x = 34 + k * 71,
+          y = 78 + 18 * (j - (n - 1) / 2);
+        if (k < 3)
+          s += repeat(layers[k + 1], (i) =>
+            line(
+              x,
+              y,
+              x + 71,
+              78 + 18 * (i - (layers[k + 1] - 1) / 2),
+              k % 2 ? d : c,
+              0.8,
+              0.16 + rand() * 0.42,
+            ),
+          );
+        s += node(x, y, 3.4, k % 2 ? d : c);
+      }
+    });
+  } else {
+    label = "趋势演化示意";
+    s +=
+      repeat(22, (i) =>
+        path(
+          "M-5 " +
+            (135 - i * 2) +
+            " C100 " +
+            (rand() * 84 + 21) +
+            " 154 " +
+            (159 - i) +
+            " 285 " +
+            (12 + i * 2),
+          i % 3 ? c : d,
+          1,
+          0.56,
+        ),
+      ) +
+      path("M0 132 Q180 116 267 20", d, 2.5) +
+      node(267, 20, 4, d);
+  }
+  return (
+    '<svg class="illustration" role="img" aria-label="' +
+    t(label, "Conceptual illustration") +
+    '" viewBox="0 0 280 156"><title>' +
+    t(label, "Conceptual illustration") +
+    "</title>" +
+    s +
+    "</svg>"
+  );
+}
+const section = (id, a, b, body, link = "") =>
+  '<section id="' +
+  id +
+  '"><div class="heading"><h2>' +
+  t(a + "<span>" + b + "</span>", b) +
+  "</h2>" +
+  link +
+  "</div>" +
+  body +
+  "</section>";
+const row = (date, title, desc = "") =>
+  '<div class="row"><div class="year">' +
+  date +
+  "</div><div><h3>" +
+  title +
+  "</h3>" +
+  (desc ? '<p class="desc">' + desc + "</p>" : "") +
+  "</div></div>";
+const rows = (arr) =>
+  arr
+    .map(([y, a, b, c, d]) =>
+      row(y.replace("至今", t("至今", "Present")), t(a, b), t(c, d)),
+    )
+    .join("");
+function groups(k) {
+  return projects
+    .filter((p) => p[4] === k)
+    .map(([code, title, org, date]) =>
+      row(code, title, org + (date ? " · " + date : "")),
+    )
+    .join("");
+}
+const fold = (label, body) =>
+  "<details><summary>" + label + "</summary>" + body + "</details>";
+function paper([id, y, name, author, j, v, url], i) {
+  let link =
+    url || "https://scholar.google.com/scholar?q=" + encodeURIComponent(name);
+  let authors = author
+    .replaceAll("余辉", "<strong>余辉</strong>")
+    .replace("Yu H", "<strong>Yu H</strong>");
+  return (
+    '<article class="paper">' +
+    figure(id, name) +
+    "<div><h3>" +
+    name +
+    "</h3>" +
+    (authors ? '<p class="authors">' + authors + "</p>" : "") +
+    '<div class="meta"><b>' +
+    j +
+    "</b> · " +
+    y +
+    " · " +
+    v
+      .replace("录用", t("已录用", "Accepted"))
+      .replace("网络首发", t("网络首发", "Online first")) +
+    '</div><div class="links"><a target="_blank" rel="noopener" href="' +
+    link +
+    '">' +
+    (url ? t("论文链接", "Article") : t("学术检索", "Scholar")) +
+    ' ↗</a><button onclick="cite(' +
+    id +
+    ')">BibTeX</button></div></div></article>'
+  );
+}
+function cite(id) {
+  const [_, y, title, a, j, v, url] = papers.find((x) => x[0] === id);
+  const m = v.match(/^(\d*)\((\d+)\):\s*(.*)/);
+  let fields = {
+    title,
+    author: a
+      .replaceAll("*", "")
+      .replace(/，?等$/, "，others")
+      .replace(/，|, /g, " and "),
+    journal: j,
+    year: y,
+    volume: m?.[1],
+    number: m?.[2],
+    pages: m?.[3].replaceAll("-", "--").replace("+", ", "),
+    note: m ? "" : v,
+    url,
+  };
+  let box = $("textarea");
+  box.value =
+    "@article{Yu" +
+    y +
+    "_" +
+    id +
+    ",\n" +
+    Object.entries(fields)
+      .filter(([k, v]) => v)
+      .map(([k, v]) => "  " + k + " = {" + v + "}")
+      .join(",\n") +
+    "\n}";
+  $("#copy").textContent = t("复制", "Copy");
+  $("dialog").showModal();
+  $("#copy").onclick = async () => {
+    box.select();
+    try {
+      await navigator.clipboard.writeText(box.value);
+      $("#copy").textContent = t("已复制", "Copied");
+    } catch {
+      $("#copy").textContent = t("按 Ctrl+C 复制", "Press Ctrl+C");
+    }
+  };
+}
+function filters() {
+  return (
+    '<div class="filters"><input aria-label="Search" type="search" placeholder="' +
+    t("搜索题名、作者或期刊", "Title, author or journal") +
+    '"><select aria-label="Year"><option value="">' +
+    t("全部年份", "All years") +
+    "</option>" +
+    [...new Set(papers.map((p) => p[1]))]
+      .map((y) => "<option>" + y + "</option>")
+      .join("") +
+    '</select><select aria-label="Status"><option value="">' +
+    t("全部状态", "All statuses") +
+    '</option><option value="published">' +
+    t("已发表", "Published") +
+    '</option><option value="accepted">' +
+    t("已录用", "Accepted") +
+    '</option></select><button onclick="resetFilters()">' +
+    t("重置", "Reset") +
+    '</button></div><div class="muted" id="count" aria-live="polite"></div><div id="results"></div>'
+  );
+}
+function update() {
+  let list = papers.filter(
+    (p) =>
+      (!year || p[1] == year) &&
+      (!statusFilter ||
+        (p[5] === "录用" ? "accepted" : "published") === statusFilter) &&
+      p
+        .slice(2, 5)
+        .join(" ")
+        .toLowerCase()
+        .includes(query.trim().toLowerCase()),
+  );
+  $("#count").textContent = list.length + t(" 篇", " results");
+  $("#results").innerHTML =
+    list.map(paper).join("") ||
+    t(
+      "未找到匹配的论文，请调整筛选条件。",
+      "No matching papers. Try changing the filters.",
+    );
+}
+function resetFilters() {
+  year = query = statusFilter = "";
+  bind();
+}
+function bind() {
+  let a = $("input"),
+    b = $("select"),
+    c = $("select[aria-label=Status]");
+  a.value = query;
+  b.value = year;
+  c.value = statusFilter;
+  a.oninput = () => {
+    query = a.value;
+    update();
+  };
+  b.onchange = () => {
+    year = b.value;
+    update();
+  };
+  c.onchange = () => {
+    statusFilter = c.value;
+    update();
+  };
+  update();
+}
+function draw() {
+  let full = location.hash === "#papers";
+  document.documentElement.lang = t("zh-CN", "en");
+  $("#lang").textContent = t("EN", "中文");
+  $("nav").innerHTML = nav
+    .map(([id, a, b]) => '<a href="#' + id + '">' + t(a, b) + "</a>")
+    .join("");
+  let institution = t(
+    "湖北工业大学 · 经济与管理学院",
+    "School of Economics and Management · Hubei University of Technology",
+  );
+  let hero =
+    '<div class="hero">' +
+    landscape() +
+    '<div class="wrap intro"><div class="kicker">' +
+    institution +
+    "</div><h1>" +
+    t("余辉<small>Hui Yu</small>", "Hui Yu<small>余辉</small>") +
+    '</h1><p class="role">' +
+    t(
+      "副教授 · 硕士生导师 · 信息管理系副主任",
+      "Associate Professor · Master’s Supervisor · Deputy Chair, Department of Information Management",
+    ) +
+    '</p><p class="bio">' +
+    t(
+      "我的研究聚焦于科技情报与服务、技术需求感知和数据资产。我关注如何从早期信号中识别新兴技术需求，找到与之匹配的技术成果，并评估数据在不同场景中的价值。",
+      "My research focuses on science and technology intelligence, emerging technology needs and data assets. I study how to detect early demand, match technologies to needs and value data across applications.",
+    ) +
+    "</p>" +
+    mail +
+    "</div></div>";
+  let content = full
+    ? section(
+        "papers",
+        "学术论文",
+        "Publications",
+        note() + filters(),
+        '<a href="#home">← ' + t("返回首页", "Home") + "</a>",
+      )
+    : section(
+        "research",
+        "研究方向",
+        "Research interests",
+        '<div class="grid">' +
+          topics
+            .map(
+              ([a, b, c, d], i) =>
+                '<div><div class="num">0' +
+                (i + 1) +
+                "</div><h3>" +
+                t(a, b) +
+                '</h3><p class="desc">' +
+                t(c, d) +
+                "</p></div>",
+            )
+            .join("") +
+          "</div>",
+      ) +
+      section(
+        "featured",
+        "代表性论文",
+        "Selected publications",
+        note() +
+          selected
+            .slice(0, 4)
+            .map((id) => papers.find((p) => p[0] === id))
+            .map(paper)
+            .join("") +
+          '<a class="more" style="width:fit-content" href="#papers">' +
+          t("查看全部论文", "All publications") +
+          " →</a>",
+        '<a href="#papers">' +
+          t("全部论文", "All papers") +
+          " (" +
+          papers.length +
+          ") ↗</a>",
+      ) +
+      section(
+        "projects",
+        "科研项目",
+        "Projects",
+        "<h3>" +
+          t("主持项目", "Principal investigator") +
+          "</h3>" +
+          groups(0) +
+          fold(t("教研项目", "Teaching projects") + " (2)", groups(1)) +
+          fold(t("参与项目", "Contributing researcher") + " (9)", groups(2)),
+      ) +
+      section(
+        "teaching",
+        "教学与指导",
+        "Teaching and mentoring",
+        teaching
+          .slice(0, 2)
+          .map(([y, a, b], i) =>
+            row(t(y, ["Courses", "Practicum"][i]), t(a, b)),
+          )
+          .join("") +
+          fold(
+            t(
+              "学生竞赛与创新项目",
+              "Student competitions and innovation projects",
+            ),
+            rows(teaching.slice(2)),
+          ),
+      ) +
+      section(
+        "education",
+        "工作与教育经历",
+        "Career and education",
+        rows(experience),
+      ) +
+      section(
+        "awards",
+        "部分荣誉",
+        "Selected honors",
+        rows(honors.slice(0, 5)) +
+          fold(t("更多荣誉", "More honors"), rows(honors.slice(5))),
+      );
+  $("main").innerHTML =
+    (full ? "" : hero) +
+    '<div class="wrap">' +
+    content +
+    '</div><dialog><h3>BibTeX</h3><textarea readonly aria-label="BibTeX"></textarea><button id="copy"></button><button onclick="this.parentNode.close()">' +
+    t("关闭", "Close") +
+    "</button></dialog>";
+  $("footer").innerHTML =
+    '<div class="wrap"><h2>' +
+    t("联系我", "Contact") +
+    "</h2><p>" +
+    institution +
+    "</p>" +
+    mail +
+    '<a href="#home">' +
+    t("回到首页", "Home") +
+    " ↑</a></div>";
+  if (full) bind();
+  else globe();
+  highlight();
+}
+function highlight() {
+  let id = "home";
+  document.querySelectorAll("section").forEach((e) => {
+    if (e.getBoundingClientRect().top < 105) id = e.id;
+  });
+  if (id === "featured") id = "papers";
+  if (innerHeight + scrollY >= document.documentElement.scrollHeight - 3)
+    id = "contact";
+  document
+    .querySelectorAll("nav a")
+    .forEach((a) => a.classList.toggle("active", a.hash === "#" + id));
+}
+function route() {
+  draw();
+  (
+    document.getElementById(location.hash.slice(1)) || $("main")
+  ).scrollIntoView();
+  highlight();
+}
+window.addEventListener("hashchange", route);
+window.addEventListener("scroll", highlight);
+$("#lang").onclick = () => {
+  let open = [...document.querySelectorAll("details")].map((d) => d.open);
+  let id = [...document.querySelectorAll("section")]
+    .filter((s) => s.getBoundingClientRect().top < 105)
+    .pop()?.id;
+  en = !en;
+  draw();
+  document.querySelectorAll("details").forEach((d, i) => (d.open = open[i]));
+  if (id) document.getElementById(id).scrollIntoView();
+};
+$("#menu").onclick = () =>
+  $("#menu").setAttribute("aria-expanded", $("nav").classList.toggle("open"));
+$("nav").onclick = () => {
+  $("nav").classList.remove("open");
+  $("#menu").setAttribute("aria-expanded", "false");
+};
+route();
+</script>
+  </body>
+</html>
